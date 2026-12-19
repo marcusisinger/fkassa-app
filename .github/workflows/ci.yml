@@ -10,6 +10,6 @@ jobs:
       - uses: actions/checkout@v4
       - name: Build (iOS Simulator, unsigned)
         run: >
-          xcodebuild -project budget.xcodeproj -target salary
+          xcodebuild -project salary.xcodeproj -target salary
           -destination 'generic/platform=iOS Simulator'
           CODE_SIGNING_ALLOWED=NO build
