@@ -8,6 +8,9 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Resolve Swift packages
+        run: xcodebuild -project salary.xcodeproj -resolvePackageDependencies
+
       - name: Build (iOS Simulator, unsigned)
         run: >
           xcodebuild -project salary.xcodeproj -target salary
